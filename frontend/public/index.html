@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"/>
+  <meta name="theme-color" content="#1a0a1e"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <title>SURAKSHA</title>
+  <link rel="manifest" href="/manifest.json"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body,#root{height:100%;background:#1a0a1e}
+    #splash{
+      position:fixed;inset:0;background:#1a0a1e;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:14px;z-index:9999;transition:opacity .5s
+    }
+    #splash-shield{font-size:52px;animation:pulse 1.2s ease-in-out infinite}
+    #splash-name{font-size:22px;font-weight:900;letter-spacing:4px;color:#f43f75;font-family:system-ui}
+    #splash-tag{font-size:11px;color:#7c6680;letter-spacing:2px;font-family:system-ui}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+  </style>
+</head>
+<body>
+  <div id="splash">
+    <div id="splash-shield">🛡️</div>
+    <div id="splash-name">SURAKSHA</div>
+    <div id="splash-tag">WOMEN SAFETY</div>
+  </div>
+  <div id="root"></div>
+  <script>
+    window.addEventListener('load',()=>{
+      setTimeout(()=>{
+        const s=document.getElementById('splash');
+        if(s){s.style.opacity='0';setTimeout(()=>s.remove(),500)}
+      },900);
+    });
+  </script>
+</body>
+</html>

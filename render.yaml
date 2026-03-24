@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: suraksha-backend
+    env: node
+    region: singapore          # closest to India
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      # Set these in Render dashboard:
+      # MONGODB_URI
+      # JWT_SECRET
+      # CLOUDINARY_CLOUD_NAME
+      # CLOUDINARY_API_KEY
+      # CLOUDINARY_API_SECRET
+      # CLIENT_URL  ← your Vercel URL
+    healthCheckPath: /api/health

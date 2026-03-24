@@ -1,0 +1,20 @@
+{
+  "short_name": "SURAKSHA",
+  "name": "SURAKSHA – Women Safety",
+  "description": "Emergency SOS, safe routes, and real-time safety alerts for women",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a0a1e",
+  "background_color": "#1a0a1e",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["safety", "utilities"],
+  "prefer_related_applications": false
+}
